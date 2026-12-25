@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LUMORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">LUMORA</a>
+  <div class="header-actions">
+    <button class="icon-btn" onclick="openModal('loginModal')">👤</button>
+    <button class="icon-btn" onclick="openWishlist()">♡ <span id="wishCount">0</span></button>
+    <button class="icon-btn" onclick="openCart()">🛒 <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">HOME</a>
+  <a href="shop.html">SHOP</a>
+  <a href="about.html">ABOUT</a>
+  <a href="contact.html">CONTACT</a>
+</nav>
+
+<section class="contact-section">
+  <div class="contact-heading">
+    <h1>Get In Touch</h1>
+    <p>We would love to hear from you.</p>
+  </div>
+
+  <div class="contact-card">
+    <form onsubmit="sendMessage(event)">
+
+      <label>Your Name</label>
+      <input type="text" id="customerName"
+        placeholder="Enter your name" required>
+
+      <label>Your Email</label>
+      <input type="email" id="customerEmail"
+        placeholder="Enter your email" required>
+
+      <label>Your Message</label>
+      <textarea id="customerMessage"
+        rows="5" placeholder="Write your message..."
+        required></textarea>
+
+      <button type="submit" class="btn">
+        SEND MESSAGE
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <h2>LUMORA</h2>
+  <p>THE ART OF SKINCARE</p>
+  <p>© 2026 LUMORA. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

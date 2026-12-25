@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA | Luxury Skincare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- SPLASH INTRO -->
+  <div id="splash">
+
+    <div class="splash-name">
+      <span>L</span>
+      <span>U</span>
+      <span>M</span>
+      <span>O</span>
+      <span>R</span>
+      <span>A</span>
+    </div>
+
+    <div class="splash-line"></div>
+
+    <div class="splash-sub">
+      <span>T</span><span>H</span><span>E</span>
+      <span class="space"></span>
+      <span>A</span><span>R</span><span>T</span>
+      <span class="space"></span>
+      <span>O</span><span>F</span>
+      <span class="space"></span>
+      <span>S</span><span>K</span><span>I</span>
+      <span>N</span><span>C</span><span>A</span>
+      <span>R</span><span>E</span>
+    </div>
+
+  </div>
+
+  <!-- HEADER -->
+  <header>
+
+    <a href="index.html" class="logo">LUMORA</a>
+
+    <div class="header-actions">
+
+      <button class="icon-btn"
+        onclick="openModal('loginModal')"
+        aria-label="Login">👤</button>
+
+      <button class="icon-btn"
+        onclick="openWishlist()"
+        aria-label="Wishlist">
+        ♡ <span id="wishCount">0</span>
+      </button>
+
+      <button class="icon-btn"
+        onclick="openCart()"
+        aria-label="Shopping Bag">
+        🛒 <span id="cartCount">0</span>
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <p class="hero-small">WELCOME TO LUMORA</p>
+
+      <h1>
+        Beauty Begins<br>
+        With Care
+      </h1>
+
+      <p>
+        Discover the art of luxury skincare.
+      </p>
+
+      <a href="shop.html" class="hero-btn">
+        EXPLORE COLLECTION
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- OUR COLLECTION -->
+  <section class="products-section">
+
+    <div class="section-heading">
+
+      <p>THE LUMORA EXPERIENCE</p>
+
+      <h2>Our Collection</h2>
+
+      <span>
+        Carefully selected essentials for your skincare routine.
+      </span>
+
+    </div>
+
+    <div class="product-grid" id="featuredProducts">
+    </div>
+
+    <div class="view-all">
+      <a href="shop.html" class="hero-btn">
+        VIEW ALL PRODUCTS
+      </a>
+    </div>
+
+  </section>
+
+  <!-- BRAND INTRO -->
+  <section class="brand-intro">
+
+    <p>DISCOVER LUMORA</p>
+
+    <h2>Where Beauty Meets Elegance</h2>
+
+    <p>
+      LUMORA brings together thoughtful skincare
+      and timeless elegance. Discover a collection
+      created to make everyday care feel special.
+    </p>
+
+    <a href="about.html" class="hero-btn">
+      OUR STORY
+    </a>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h2>LUMORA</h2>
+
+    <p>THE ART OF SKINCARE</p>
+
+    <p>© 2026 LUMORA. All Rights Reserved.</p>
+
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+
+    <div class="modal-content">
+
+      <button class="close-btn"
+        onclick="closeModal('loginModal')">×</button>
+
+      <h2>Welcome to LUMORA</h2>
+
+      <p>Login feature coming soon.</p>
+
+    </div>
+
+  </div>
+
+  <!-- CART MODAL -->
+  <div id="cartModal" class="modal">
+
+    <div class="modal-content">
+
+      <button class="close-btn"
+        onclick="closeModal('cartModal')">×</button>
+
+      <h2>Your Shopping Bag</h2>
+
+      <div id="cartItems"></div>
+
+    </div>
+
+  </div>
+
+  <!-- WISHLIST MODAL -->
+  <div id="wishlistModal" class="modal">
+
+    <div class="modal-content">
+
+      <button class="close-btn"
+        onclick="closeModal('wishlistModal')">×</button>
+
+      <h2>Your Wishlist</h2>
+
+      <div id="wishlistItems"></div>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

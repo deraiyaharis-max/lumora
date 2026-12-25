@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | LUMORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">LUMORA</a>
+
+  <div class="header-actions">
+    <button class="icon-btn" onclick="openModal('loginModal')">👤</button>
+    <button class="icon-btn" onclick="openWishlist()">♡ <span id="wishCount">0</span></button>
+    <button class="icon-btn" onclick="openCart()">🛒 <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">HOME</a>
+  <a href="shop.html">SHOP</a>
+  <a href="about.html">ABOUT</a>
+  <a href="contact.html">CONTACT</a>
+</nav>
+
+<section class="section">
+  <h2>Our Collection</h2>
+  <p class="section-subtitle">Discover the art of luxury skincare.</p>
+
+  <div class="product-grid" id="productList"></div>
+</section>
+
+<footer>
+  <h2>LUMORA</h2>
+  <p>THE ART OF SKINCARE</p>
+  <p>© 2026 LUMORA. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
